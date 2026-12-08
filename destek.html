@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destek & Şikayet – NORA STUDIOS</title>
+  <meta name="description" content="NORA STUDIOS oyun ve uygulamaları için destek, hata bildirimi, öneri ve şikayet.">
+  <meta name="theme-color" content="#07080c">
+  <link rel="icon" type="image/svg+xml" href="assets/n-logo.svg">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("nora-theme")||"dark"}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="destek">
+  <header id="site-header"></header>
+
+  <main>
+    <div class="container page-head">
+      <div class="crumbs"><a href="index.html">Ana Sayfa</a><span>/</span><span>Destek</span></div>
+      <h1>Destek & Şikayet</h1>
+      <p>Bir hata mı buldun, önerin mi var, ya da bir şeyden memnun kalmadın mı? Bize yaz, her mesaj okunur ve yanıtlanır.</p>
+    </div>
+
+    <section class="container support">
+      <div class="contact-list">
+        <div class="contact reveal">
+          <span class="dot"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <div style="flex:1;min-width:0"><small>E-posta</small><a class="js-email" href="#" style="font-weight:700;word-break:break-all"></a></div>
+          <button class="btn btn-ghost" id="copy-email" type="button" style="padding:8px 14px">Kopyala</button>
+        </div>
+        <div class="contact reveal">
+          <span class="dot"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div><small>Yanıt süresi</small><strong>Genellikle 1–3 iş günü</strong></div>
+        </div>
+        <div class="contact reveal">
+          <span class="dot"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+          <div><small>Gizlilik</small><a href="gizlilik.html"><strong>Gizlilik Politikası</strong></a></div>
+        </div>
+      </div>
+
+      <form class="panel reveal" id="support-form" novalidate>
+        <h2>Mesaj gönder</h2>
+        <div class="row-2">
+          <div class="field"><label for="ad">Ad Soyad</label><input id="ad" name="ad" required autocomplete="name"></div>
+          <div class="field"><label for="eposta">E-posta adresin</label><input id="eposta" name="eposta" type="email" required autocomplete="email"></div>
+        </div>
+        <div class="row-2">
+          <div class="field"><label for="tur">Konu</label>
+            <select id="tur" name="tur">
+              <option>Destek</option>
+              <option>Hata Bildirimi</option>
+              <option>Şikayet</option>
+              <option>Öneri</option>
+              <option>İş Birliği</option>
+            </select>
+          </div>
+          <div class="field"><label for="proje">İlgili proje</label><select id="proje" name="proje"></select></div>
+        </div>
+        <div class="field"><label for="mesaj">Mesajın</label><textarea id="mesaj" name="mesaj" required placeholder="Sorunu ya da önerini detaylı anlat. Hata bildiriyorsan cihaz modelini de yazarsan çok yardımcı olur."></textarea></div>
+        <button class="btn btn-primary" type="submit">Mesajı Hazırla & Gönder</button>
+        <p class="form-note" id="form-note">Gönder'e bastığında e-posta uygulaman mesaj hazır şekilde açılır.</p>
+      </form>
+    </section>
+
+    <section class="container section" id="sss">
+      <div class="section-head"><div><h2>Sık Sorulan Sorular</h2></div></div>
+      <div class="faq">
+        <details class="reveal"><summary>Oyunlar ve uygulamalar ne zaman yayınlanacak?</summary><p>Projeler hazır oldukça Google Play'de yayınlanıyor. Yayına giren projenin sayfasında "Google Play'den İndir" butonu aktif olur.</p></details>
+        <details class="reveal"><summary>Bir hata buldum, nasıl bildiririm?</summary><p>Yukarıdaki formda konu olarak "Hata Bildirimi"ni seç, ilgili projeyi işaretle ve hatayı mümkün olduğunca detaylı anlat. Cihaz modelin ve Android sürümün çok işe yarar.</p></details>
+        <details class="reveal"><summary>Verilerim nasıl kullanılıyor?</summary><p>Tüm detaylar Gizlilik Politikası sayfasında. Kısaca: verilerin satılmaz ve yalnızca uygulamanın çalışması için gerektiği kadar kullanılır.</p></details>
+        <details class="reveal"><summary>İş birliği yapabilir miyiz?</summary><p>Elbette. Formda konu olarak "İş Birliği"ni seçip bize yazabilirsin.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Yeni proje eklediğinde buraya da bir <url> satırı ekle -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://nora-123-x.github.io/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://nora-123-x.github.io/projeler.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://nora-123-x.github.io/proje.html?id=sprited-away</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://nora-123-x.github.io/proje.html?id=oxdart</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://nora-123-x.github.io/proje.html?id=nora</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://nora-123-x.github.io/destek.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://nora-123-x.github.io/gizlilik.html</loc><lastmod>2026-12-04</lastmod></url>
+</urlset>
