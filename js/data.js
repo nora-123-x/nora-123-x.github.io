@@ -45,16 +45,16 @@ window.SITE = {
 
 window.PROJECTS = [
   {
-    id: "sprited-away",
+    id: "ruh-kacisi",
     type: "oyun",
-    title: "Sprited Away",
+    title: "NORA: Ruh Kaçışı",
     tagline: "Işığını kaybetme. Onu bul. Birlikte çık.",
     genre: "Platform · Hikâye",
     status: "yakinda",
     date: "2026-12-04",
     platform: "Android",
     colors: ["#7f1d1d", "#0b0b0f"],
-    cover: "assets/projeler/sprited-away/kapak.webp",
+    cover: "assets/projeler/ruh-kacisi/kapak.webp",
     description:
       "Karanlık, gerilimli ve hikâye odaklı bir platform oyunu.\n\nRuhları bedenlerinden koparılan Lyra ve Kairo artık yalnızca birer ışık. Saldıramazlar, tek bir darbe onları dağıtabilir. Ama gardiyanların ve canavarların bedenlerine sızıp onları kontrol edebilirler.\n\nIşığını kaybetme. Onu bul. Birlikte çık.",
     story:
@@ -67,10 +67,10 @@ window.PROJECTS = [
       "Sırlarla dolu, hikâye odaklı bir macera",
     ],
     screenshots: [
-      "assets/projeler/sprited-away/ekran-1.webp",
-      "assets/projeler/sprited-away/ekran-2.webp",
-      "assets/projeler/sprited-away/ekran-3.webp",
-      "assets/projeler/sprited-away/ekran-4.webp",
+      "assets/projeler/ruh-kacisi/ekran-1.webp",
+      "assets/projeler/ruh-kacisi/ekran-2.webp",
+      "assets/projeler/ruh-kacisi/ekran-3.webp",
+      "assets/projeler/ruh-kacisi/ekran-4.webp",
     ],
     video: null,
     playStore: "",
